@@ -1,0 +1,26 @@
+Pour lancer en local
+
+Back-End :
+---------
+
+cd "TP3\Code\Back End\Serveur\Serveur" 
+
+dotnet run --urls http://localhost:5235
+
+Front-End :
+---------
+
+cd "TP3\Code\Front End"
+
+npm.cmd run dev (ouvre http://localhost:5173, simulateur sur /simulateur)
+
+Compte démo :
+-----------
+
+Email : kass0007@uqar.ca
+
+Password : demo1234
+
+Carte acceptée : 4242 4242 4242 4242
+
+Carte refusée : 4000 0000 0000 0002

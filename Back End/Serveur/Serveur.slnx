@@ -1,0 +1,6 @@
+<Solution>
+  <Project Path="Core/Core.csproj" />
+  <Project Path="Infrastructure/Infrastructure.csproj" />
+  <Project Path="Serveur/Serveur.csproj" />
+  <Project Path="SharedKernel/SharedKernel.csproj" />
+</Solution>

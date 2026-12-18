@@ -1,0 +1,174 @@
+[
+ {
+  "nom": "Électronique & High-Tech",
+  "icone": "📱",
+  "sousCategories": [
+   "Smartphones",
+   "Tablettes & Liseuses",
+   "Audio & Casques",
+   "Accessoires téléphonie",
+   "Montres connectées",
+   "Disques & Stockage",
+   "Écrans & Moniteurs",
+   "Photo & Caméras"
+  ]
+ },
+ {
+  "nom": "Informatique & Bureau",
+  "icone": "💻",
+  "sousCategories": [
+   "Ordinateurs portables",
+   "Claviers & Souris",
+   "Réseau & Wi-Fi",
+   "Mobilier de bureau",
+   "Fournitures de bureau",
+   "Imprimantes & Encre"
+  ]
+ },
+ {
+  "nom": "Mode Homme",
+  "icone": "👔",
+  "sousCategories": [
+   "Chemises",
+   "T-Shirts & Polos",
+   "Vestes & Manteaux",
+   "Jeans & Pantalons",
+   "Chaussures homme",
+   "Sacs & Accessoires"
+  ]
+ },
+ {
+  "nom": "Mode Femme",
+  "icone": "👗",
+  "sousCategories": [
+   "Robes & Ensembles",
+   "Hauts & T-Shirts",
+   "Manteaux & Vestes",
+   "Pantalons & Jupes",
+   "Chaussures femme",
+   "Sacs à main"
+  ]
+ },
+ {
+  "nom": "Bijoux & Horlogerie",
+  "icone": "💍",
+  "sousCategories": [
+   "Bagues & Alliances",
+   "Bracelets & Chaînes",
+   "Boucles & Pendentifs",
+   "Montres homme",
+   "Montres femme"
+  ]
+ },
+ {
+  "nom": "Maison & Cuisine",
+  "icone": "🏠",
+  "sousCategories": [
+   "Meubles",
+   "Éclairage & Déco",
+   "Ustensiles de cuisine",
+   "Casseroles & Poêles",
+   "Vaisselle & Rangement",
+   "Petit électroménager",
+   "Literie & Linge de maison"
+  ]
+ },
+ {
+  "nom": "Sports & Loisirs",
+  "icone": "⚽",
+  "sousCategories": [
+   "Sports de balle",
+   "Raquettes & Golf",
+   "Fitness & Musculation",
+   "Plein air & Camping",
+   "Cyclisme",
+   "Yoga & Pilates"
+  ]
+ },
+ {
+  "nom": "Beauté & Santé",
+  "icone": "💄",
+  "sousCategories": [
+   "Maquillage",
+   "Parfums",
+   "Soins du corps",
+   "Soins du visage",
+   "Soins capillaires",
+   "Bien-être & Santé"
+  ]
+ },
+ {
+  "nom": "Jeux vidéo & Consoles",
+  "icone": "🎮",
+  "sousCategories": [
+   "Consoles",
+   "Manettes & Casques",
+   "Jeux",
+   "Accessoires gaming"
+  ]
+ },
+ {
+  "nom": "Jouets & Jeux",
+  "icone": "🧸",
+  "sousCategories": [
+   "Jeux de société",
+   "LEGO & Construction",
+   "Poupées & Figurines",
+   "Jouets éducatifs",
+   "Jeux d’extérieur"
+  ]
+ },
+ {
+  "nom": "Livres",
+  "icone": "📚",
+  "sousCategories": [
+   "Romans",
+   "Polars & Thrillers",
+   "BD & Mangas",
+   "Jeunesse",
+   "Développement personnel"
+  ]
+ },
+ {
+  "nom": "Bébé & Puériculture",
+  "icone": "🍼",
+  "sousCategories": [
+   "Poussettes & Sièges d’auto",
+   "Couches & Change",
+   "Alimentation bébé",
+   "Jouets d’éveil"
+  ]
+ },
+ {
+  "nom": "Animalerie",
+  "icone": "🐾",
+  "sousCategories": [
+   "Chiens",
+   "Chats",
+   "Aquariophilie",
+   "Oiseaux & Rongeurs"
+  ]
+ },
+ {
+  "nom": "Épicerie",
+  "icone": "🛒",
+  "sousCategories": [
+   "Fruits & Légumes",
+   "Produits laitiers & Œufs",
+   "Boissons",
+   "Garde-manger",
+   "Viandes & Poissons",
+   "Produits de l’érable"
+  ]
+ },
+ {
+  "nom": "Bricolage & Jardin",
+  "icone": "🛠️",
+  "sousCategories": [
+   "Outils électriques",
+   "Outillage à main",
+   "Jardinage",
+   "Barbecues & Plein air"
+  ]
+ }
+]
